@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список пользователей</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .user-list {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .user-item {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            transition: background-color 0.3s;
+        }
+        .user-item:hover {
+            background-color: #f8f9fa;
+        }
+        .user-name {
+            font-weight: bold;
+            color: #007bff;
+            font-size: 18px;
+        }
+        .user-email {
+            color: #666;
+            margin-top: 5px;
+        }
+        .user-email a {
+            color: #666;
+            text-decoration: none;
+        }
+        .user-email a:hover {
+            color: #007bff;
+            text-decoration: underline;
+        }
+        .empty-message {
+            text-align: center;
+            padding: 40px;
+            color: #999;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>📋 Список пользователей</h1>
+
+    <div class="user-list">
+        
+            
+            <div class="user-item">
+                <div class="user-name">
+                    👤 Иван Петров
+                </div>
+                <div class="user-email">
+                    📧 <a href="mailto:ivan.petrov@example.com">ivan.petrov@example.com</a>
+                </div>
+            </div>
+            
+            <div class="user-item">
+                <div class="user-name">
+                    👤 Мария Иванова
+                </div>
+                <div class="user-email">
+                    📧 <a href="mailto:maria.ivanova@example.com">maria.ivanova@example.com</a>
+                </div>
+            </div>
+            
+            <div class="user-item">
+                <div class="user-name">
+                    👤 Алексей Смирнов
+                </div>
+                <div class="user-email">
+                    📧 <a href="mailto:alexey.smirnov@example.com">alexey.smirnov@example.com</a>
+                </div>
+            </div>
+            
+            <div class="user-item">
+                <div class="user-name">
+                    👤 Елена Козлова
+                </div>
+                <div class="user-email">
+                    📧 <a href="mailto:elena.kozlova@example.com">elena.kozlova@example.com</a>
+                </div>
+            </div>
+            
+            <div class="user-item">
+                <div class="user-name">
+                    👤 Дмитрий Волков
+                </div>
+                <div class="user-email">
+                    📧 <a href="mailto:dmitry.volkov@example.com">dmitry.volkov@example.com</a>
+                </div>
+            </div>
+            
+        
+    </div>
+
+    <div style="text-align: center; margin-top: 20px; color: #999; font-size: 12px;">
+        Всего пользователей: 5
+    </div>
+</body>
+</html>
